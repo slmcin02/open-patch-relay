@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "open-patch-relay: Defensive Security Evidence Ledger & Coordinated Remediation Framework"
+message: "If you reference this defensive security framework or ledger schema, please cite it using the metadata below."
+type: software
+authors:
+  - alias: "slmcin02"
+repository-code: "https://github.com/slmcin02/open-patch-relay"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-21"
